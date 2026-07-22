@@ -10,6 +10,11 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
     <style>
+        body {
+            overflow-x: hidden;
+            margin: 2px;
+        }
+
         /* Ukuran Mobile */
         @media (max-width: 600px) {
             .address h1 {
@@ -25,193 +30,328 @@
             height: 400px;
             object-fit: cover;
         }
+
+        p {
+            text-align: justify;
+        }
     </style>
 </head>
 
 <body class="bg-light">
-    <div class="container mt-3 border">
-        <div class="row mt-3">
-            <!-- header -->
-            <div class="col-md-2 p-4 bg-light d-flex justify-content-center align-items-center">
-                <img class=" img-fluid rounded-circle" src="assets/img/logo ppkd.png" style="width: 100px;" alt="">
-            </div>
-            <div class="address col-md-8 bg-light text-center pt-4">
-                <h1 class="mt-2 mb-0 fw-bold">PPKD JAKARTA PUSAT</h1>
-                <p class="mt-1 fs-6 fw-light">Jl. Karet Pasar Baru Barat, Karet Tengsin, Kecamatan Tanah Abang, Kota
-                    Jakarta
-                    Pusat,
-                    Daerah Khusus
-                    Ibukota Jakarta 10250</p>
-            </div>
-            <div class="col-md-2 bg-light d-flex justify-content-center align-items-center">
-                <img class="img-fluid " src="assets/img/logo dki.png" style="width: 95px;" alt="">
-            </div>
-            <!-- header end -->
-
-            <!-- navbar -->
-            <nav class="navbar navbar-expand-lg bg-warning sticky-top">
-                <div class="container">
-                    <i class="bi bi-award-fill"></i>
-                    <a class="navbar-brand" href="#">PPKD JAKPUS</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div class="collapse navbar-collapse" id="navbarNav">
-                        <ul class="navbar-nav ms-auto">
-                            <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Home</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link active" href="">Login</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </nav>
-            <!-- navbar end -->
-
-            <marquee scrollamount="20" class="bg-primary fw-semibold text-light" behavior="scroll" direction="left">
-                Selamat Datang Di PPKD - Jakarta Pusat.
-            </marquee>
+    <!-- <div class="container"> -->
+    <div class="row">
+        <!-- header -->
+        <div class="col-md-2 p-4 bg-light d-flex justify-content-center align-items-center">
+            <img class=" img-fluid rounded-circle" src="assets/img/logo ppkd.png" style="width: 100px;" alt="">
         </div>
-        <!-- carousel -->
+        <div class="address col-md-8 bg-light text-center pt-4">
+            <h1 class="mt-2 mb-0 fw-bold">PPKD JAKARTA PUSAT</h1>
+            <p class="mt-1 fs-6 fw-light text-center">Jl. Karet Pasar Baru Barat, Karet Tengsin, Kecamatan Tanah
+                Abang, Kota
+                Jakarta
+                Pusat,
+                Daerah Khusus
+                Ibukota Jakarta 10250</p>
+        </div>
+        <div class="col-md-2 bg-light d-flex justify-content-center align-items-center">
+            <img class="img-fluid " src="assets/img/logo dki.png" style="width: 95px;" alt="">
+        </div>
+        <!-- header end -->
+    </div>
 
-        <div class="row border-bottom">
-            <!-- carousel kiri -->
-            <div class="col-md-8 bg-light">
-                <div id="carouselExampleCaptions" class="carousel slide m-2 pb-2">
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
-                            class="active" aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-                            aria-label="Slide 3"></button>
-                    </div>
-                    <div class="carousel-inner rounded-2">
-                        <div class="carousel-item active">
-                            <img src="assets/img/back.jpg" class="d-block w-100 carousel-img" alt="...">
-                            <div
-                                class="carousel-caption d-none d-md-flex flex-column justify-content-center align-items-center">
-                                <h5 class="text-black bg-light w-25 rounded-1 p-1">First slide label</h5>
-                                <p>Some representative placeholder content for the first slide.</p>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <img src="assets/img/jobfair.png" class="d-block w-100 carousel-img" alt="...">
-                            <div
-                                class="carousel-caption d-none d-md-flex flex-column justify-content-center align-items-center">
-                                <h5 class="text-black bg-info w-75 rounded-1 p-1">Kegiatan Jobfair di Thamrin
-                                    City
-                                </h5>
-                                <p>PPKD Jakarta Pusat berpartisipasi dalam Pameran Bursa Kerja (Job Fair)</p>
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <img src="assets/img/pelatihan.png" class="d-block w-100 carousel-img" alt="...">
-                            <div
-                                class="carousel-caption d-none d-md-flex flex-column justify-content-center align-items-center">
-                                <h5 class="text-black bg-light w-25 rounded-1 p-1">Third slide label</h5>
-                                <p>Some representative placeholder content for the third slide.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- carousel kanan -->
-            <div class="col-md-4 bg-light">
-                <div class="card mt-2" style="width: auto;">
-
-                    <img src="assets/img/pp.jpg" class="card-img-top" height="200px" style="object-fit:cover" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title">Jefri Nichol Bawa Kabar Bahagia</h5>
-                        <p class="card-text fw-lighter">Aktor Jefri Nichol tengah menikmati momen bahagia bersama
-                            keluarganya.
-                            Bukan karena proyek film terbaru, melainkan kabar menggembirakan yang datang dari sang adik,
-                            Jessi Putri, yang baru saja resmi melangsungkan acara pertunangan bersama kekasihnya.</p>
-                        <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
-                    </div>
-                </div>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-warning sticky-top px-3">
+        <div class="container-fluid px-0">
+            <i class="bi bi-award-fill me-2"></i>
+            <a class="navbar-brand" href="#">PPKD JAKPUS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Login.html">Login</a>
+                    </li>
+                </ul>
             </div>
         </div>
-        <!-- carousel end -->
+    </nav>
+    <!-- navbar end -->
 
-        <!-- berita hari ini -->
-        <h3 class="fw-bold mb-3 fs-4 my-3 text-black text-opacity-75">Berita Hari Ini</h3>
-        <!-- berita 1 -->
-        <div class="row">
-            <div class="col-md-4">
-                <img src="https://akcdn.detik.net.id/community/media/visual/2026/07/14/potret-model-rusia-viral-karena-mirip-erling-haaland-1784006538529_169.jpeg?w=700&q=90"
-                    class="img-fluid" alt="">
+    <marquee scrollamount="10" class="bg-primary fw-semibold text-light py-0" behavior="scroll" direction="left">
+        <p>Selamat datang di Portal Berita PPKD Jakarta Pusat. Terima kasih atas kunjungan Anda. Dapatkan informasi
+            terbaru seputar kegiatan, pelatihan, pengumuman, dan berbagai informasi lainnya di sini.</p>
+    </marquee>
+    <!-- carousel -->
+
+    <div class="row border-bottom pb-4">
+        <!-- carousel kiri -->
+        <div class="col-md-8 bg-light">
+            <div id="carouselExampleCaptions" class="carousel slide m-2 pb-2">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner rounded-2">
+                    <div class="carousel-item active">
+                        <img src="assets/img/back.jpg" class="d-block w-100 carousel-img" alt="...">
+                        <div
+                            class="carousel-caption d-none d-md-flex flex-column justify-content-center align-items-center">
+                            <h5 class="text-black bg-light w-25 rounded-1 p-1">First slide label</h5>
+                            <p>Some representative placeholder content for the first slide.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/img/jobfair.png" class="d-block w-100 carousel-img" alt="...">
+                        <div
+                            class="carousel-caption d-none d-md-flex flex-column justify-content-center align-items-center">
+                            <h5 class="text-black bg-info w-75 rounded-1 p-1">Kegiatan Jobfair di Thamrin
+                                City
+                            </h5>
+                            <p>PPKD Jakarta Pusat berpartisipasi dalam Pameran Bursa Kerja (Job Fair)</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/img/pelatihan.png" class="d-block w-100 carousel-img" alt="...">
+                        <div
+                            class="carousel-caption d-none d-md-flex flex-column justify-content-center align-items-center">
+                            <h5 class="text-black bg-light w-25 rounded-1 p-1">Third slide label</h5>
+                            <p>Some representative placeholder content for the third slide.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
             </div>
-            <div class="col-md-8">
+        </div>
+
+        <!-- carousel kanan -->
+        <div class="col-md-4 bg-light">
+            <div class="card mt-2" style="width: auto;">
+                <img src="assets/img/pp.jpg" class="card-img-top" height="200px" style="object-fit:cover" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Jefri Nichol Bawa Kabar Bahagia</h5>
+                    <p class="card-text fw-lighter">Aktor Jefri Nichol tengah menikmati momen bahagia bersama
+                        keluarganya.
+                        Bukan karena proyek film terbaru, melainkan kabar menggembirakan yang datang dari sang adik,
+                        Jessi Putri, yang baru saja resmi melangsungkan acara pertunangan bersama kekasihnya.</p>
+                    <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- carousel end -->
+
+    <!-- berita hari ini -->
+    <h3 class="fw-bold mb-3 fs-4 my-3 text-black text-opacity-75">Berita Hari Ini</h3>
+    <!-- berita 1 -->
+    <div class="row">
+        <div class="col-md-4 ms-2">
+            <img src="https://akcdn.detik.net.id/community/media/visual/2026/07/14/potret-model-rusia-viral-karena-mirip-erling-haaland-1784006538529_169.jpeg?w=700&q=90"
+                class="img-fluid" alt="">
+        </div>
+        <div class="col-md-6 d-flex align-items-center">
+            <div>
                 <a class="text-primary text-decoration-none fw-bold fs-3"
                     href="https://www.detik.com/pop/foto/d-8573293/potret-model-rusia-viral-karena-mirip-erling-haaland?page=5">Potret
                     Model Rusia Viral karena Mirip Erling Haaland
                 </a><br>
-                <p>Model Rusia Anastasia Kostromitina jadi perbincangan karena wajahnya dinilai mirip Erling Haaland.
-                    Video parodinya di media sosial ditonton ratusan juta kali.</p>
+                <p><i>Model Rusia Anastasia Kostromitina jadi perbincangan karena wajahnya dinilai mirip Erling
+                        Haaland.
+                        Video parodinya di media sosial ditonton ratusan juta kali.</i></p>
                 <span><i>10 Menit yang lalu.</i></span>
             </div>
         </div>
+    </div>
 
-        <!-- berita 2 -->
-        <div class="row my-4">
-            <div class="col-md-4 order-1 order-md-3">
+    <!-- berita 2 -->
+    <div class="row my-4 border-bottom pb-4">
+        <div class="col-md-4 ms-2">
+            <img src="https://akcdn.detik.net.id/community/media/visual/2026/07/21/david-beckham-1784611400801_169.png?w=700&q=90"
+                class="img-fluid" alt="">
+        </div>
+        <div class="col-md-6 d-flex align-items-center">
+            <div>
                 <a class="text-primary text-decoration-none fw-bold fs-3"
                     href="https://www.detik.com/pop/foto/d-8573293/potret-model-rusia-viral-karena-mirip-erling-haaland?page=5">Argentina
                     Gagal Jadi Juara Bertahan, Messi: Rasa Sakit Ini Begitu Besar
                 </a><br>
-                <p>Lionel Messi mengunggah postingan di Instagram setelah kekalahan Argentina melawan Spanyol di Final
-                    Piala Dunia 2026. Dalam unggahan tersebut, Messi mengungkapkan kesedihannya sekaligus mengucapkan
-                    terima kasih kepada semua yang sudah mendukung.</p>
-                <span><i>30 Menit yang lalu.</i></span>
-            </div>
-            <div class="col-md-4 order-2 order-md-2">
-                <img src="https://akcdn.detik.net.id/community/media/visual/2026/07/21/david-beckham-1784611400801_169.png?w=700&q=90"
-                    class="img-fluid" alt="">
-            </div>
-
-            <div class="col-md-4 order-3 order-md-1">
-                <a class="text-primary text-decoration-none fw-bold fs-3"
-                    href="https://www.detik.com/pop/foto/d-8573293/potret-model-rusia-viral-karena-mirip-erling-haaland?page=5">KANAN
-
-                </a><br>
-                <p>Lionel Messi mengunggah postingan di Instagram setelah kekalahan Argentina melawan Spanyol di Final
-                    Piala Dunia 2026. Dalam unggahan tersebut, Messi mengungkapkan kesedihannya sekaligus mengucapkan
+                <p class="">Lionel Messi mengunggah postingan di Instagram setelah kekalahan Argentina melawan
+                    Spanyol
+                    di Final
+                    Piala Dunia 2026. Dalam unggahan tersebut, Messi mengungkapkan kesedihannya sekaligus
+                    mengucapkan
                     terima kasih kepada semua yang sudah mendukung.</p>
                 <span><i>30 Menit yang lalu.</i></span>
             </div>
         </div>
+    </div>
+    <!-- berita hari ini end -->
+
+    <!-- Galery Profile -->
+    <!-- Galery Profile 1 -->
+    <div class="row py-3">
+        <div class="col-md-6 m-2">
+            <img src="https://akcdn.detik.net.id/community/media/visual/2026/07/14/potret-model-rusia-viral-karena-mirip-erling-haaland-1784006538529_169.jpeg?w=700&q=90"
+                class="img-fluid" alt="">
+        </div>
+        <div class="col-md-5 d-flex align-items-center">
+            <div class="">
+                <a class="text-primary text-decoration-none fw-bold fs-3"
+                    href="https://www.detik.com/pop/foto/d-8573293/potret-model-rusia-viral-karena-mirip-erling-haaland?page=5">Potret
+                    Model Rusia Viral karena Mirip Erling Haaland
+                </a><br>
+                <p class="">Model Rusia Anastasia Kostromitina jadi perbincangan karena
+                    wajahnya dinilai mirip Erling
+                    Haaland.
+                    Video parodinya di media sosial ditonton ratusan juta kali.</p>
+                <span><i>10 Menit yang lalu.</i></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Galery Profile 2 -->
+    <div class="row my-4 border-bottom pb-4">
+        <div class="col-1 px-0 mx-0 order-2 order-md-1"></div>
+        <div class="col-md-5 d-flex align-items-center order-3 order-md-2">
+            <div class="text-start text-md-end">
+                <a class="ttext-primary text-decoration-none fw-bold fs-3"
+                    href="https://www.detik.com/pop/foto/d-8573293/potret-model-rusia-viral-karena-mirip-erling-haaland?page=5">Argentina
+                    Gagal Jadi Juara Bertahan, Messi: Rasa Sakit Ini Begitu Besar
+                </a><br>
+                <p class="text-start text-md-end">Lionel Messi mengunggah postingan di Instagram setelah kekalahan
+                    Argentina
+                    melawan
+                    Spanyol
+                    di Final
+                    Piala Dunia 2026. Dalam unggahan tersebut, Messi mengungkapkan kesedihannya sekaligus
+                    mengucapkan
+                    terima kasih kepada semua yang sudah mendukung.</p>
+                <span><i>30 Menit yang lalu.</i></span>
+            </div>
+        </div>
+        <div class="col-md-6 order-1 order-md-3">
+            <img src="https://akcdn.detik.net.id/community/media/visual/2026/07/21/david-beckham-1784611400801_169.png?w=700&q=90"
+                class="img-fluid" alt="">
+        </div>
+    </div>
+    <!-- Galery profile END -->
 
 
-        <!-- berita hari ini end -->
+    <!-- Card -->
+    <!-- bungkus 1 -->
+    <div class="row px-3">
+        <!-- Card 1-->
+        <div class="col-md-6 d-flex justify-content-center py-4">
+            <div class="card">
+                <img src="https://akcdn.detik.net.id/community/media/visual/2015/07/27/22421895-a2d8-44e7-9714-3bc80b2d3e91_169.jpg?w=700&q=90"
+                    class="img-thumbnail p-2" alt="...">
+                <div class="card-body">
+                    <a
+                        class="text-primary text-decoration-none fw-bold fs-5 d-flex justify-content-center text-center mb-2">Harga
+                        Pertamax Cs Naik, Pengguna
+                        Pertalite Makin Nambah</a>
+                    <p class="card-text text-center">SKonsumsi Pertalite mengalami kenaikan. Naiknya konsumsi
+                        BBM
+                        RON 90 Pertamina itu tak lepas dari kenaikan harga BBM nonsubsidi seperti Pertamax,
+                        Pertamax
+                        Green, dan beberapa jenis lainnya.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Card 2-->
+        <div class="col-md-6 d-flex justify-content-center py-4">
+            <div class="card">
+                <img src="https://akcdn.detik.net.id/community/media/visual/2026/07/22/mrbeast-1784679328693_169.jpeg?w=700&q=90"
+                    class="img-thumbnail p-2" alt="...">
+                <div class="card-body">
+                    <a
+                        class="text-primary text-decoration-none fw-bold fs-5 d-flex justify-content-center text-center mb-2">Congrats!
+                        YouTuber MrBeast Resmi Menikah dengan Thea</a>
+                    <p class="card-text text-center">Di momen pernikahan MrBeast tampak gagah mengenakan tuksedo
+                        bernuansa putih-hitam, sementara Thea tampil memukau dengan gaun pengantin beraksen
+                        renda
+                        yang elegan. Keduanya berpose mesra dengan latar pemandangan tropis yang indah.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
-
+    <!-- bungkus 2 -->
+    <div class="row px-3">
+        <!-- Card 3 -->
+        <div class="col-md-6 d-flex justify-content-center py-4">
+            <div class="card">
+                <img src="https://akcdn.detik.net.id/community/media/visual/2026/03/10/alisson-becker-1773119685211_169.jpeg?w=700&q=90"
+                    class="img-thumbnail p-2" alt="...">
+                <div class="card-body">
+                    <a
+                        class="text-primary text-decoration-none fw-bold fs-5 d-flex justify-content-center text-center mb-2">Alisson
+                        Diharapkan Jadi
+                        'Abang-abangan'
+                        di
+                        Liverpool</a>
+                    <p class="card-text text-center">SMasa depan Alisson di Liverpool tengah jadi spekulasi
+                        menyusul
+                        kontraknya yang hanya tersisa satu tahun. Kiper asal Brasil itu dikabarkan jadi incaran
+                        Juventus.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Card 4-->
+        <div class="col-md-6 d-flex justify-content-center py-4">
+            <div class="card">
+                <img src="https://akcdn.detik.net.id/community/media/visual/2026/07/20/tangis-messi-usai-argentina-gagal-pertahankan-gelar-juara-dunia-1784505521511_169.jpeg?w=700&q=90"
+                    class="img-thumbnail p-2" alt="...">
+                <div class="card-body">
+                    <a
+                        class="text-primary text-decoration-none fw-bold fs-5 d-flex justify-content-center text-center mb-2">
+                        Messi Curhat Usai Argentina Kalah, Bikin Warganet Nelangsa
+                    </a>
+                    <p class="card-text text-center">SLionel Messi akhirnya buka suara setelah Argentina kalah
+                        dari
+                        Spanyol pada final Piala Dunia 2026. Curahan hati La Pulga yang sarat kekecewaan itu
+                        membuat
+                        para penggemarnya ikut nelangsa.</p>
+                </div>
+            </div>
+        </div>
     </div>
 
 
-    <!-- footer -->
-
-    <footer class="text-center  mt-2 bg-primary p-2">
-        <p class="mb-0">&copy 2026 - Pemrograman Batch 3</p>
-    </footer>
-
     <!-- footer End-->
+    <footer class="mt-2 bg-primary p-2">
+        <div class="row">
+            <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                <p class="mb-0 text-light">
+                    Copyright&copy; PPKD - Jakarta Pusat
+                </p>
+            </div>
 
-
+            <div class="col-md-6 text-center text-md-end">
+                <p class="mb-0 text-light">
+                    Privacy Policy
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- footer -->
 
 
 

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita</title>
+    <link rel="icon" type="image/png" href="assets/img/logo ppkd.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            overflow-y: hidden;
+            overflow-x: hidden;
+            margin: 2px;
+        }
+
+        .btn-success:hover {
+            background-color: #c9f4e0;
+        }
+
+        .btn {
+            background-color: green;
+            color: white;
+        }
+
+        #header {
+            background-color: #c9f4e0;
+        }
+
+        @media (max-width:600px) {
+            body {
+                overflow: scroll;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-light d-flex flex-column min-vh-100">
+    <main class="flex-grow-1">
+        <!-- <div class="container"> -->
+        <div class="row" id="header">
+            <!-- header -->
+            <div class="col-md-2 p-4 bg-light d-flex justify-content-center align-items-center">
+                <img class=" img-fluid rounded-circle" src="assets/img/logo ppkd.png" style="width: 100px;" alt="">
+            </div>
+            <div class="address col-md-8 bg-light text-center pt-4">
+                <h1 class="mt-2 mb-0 fw-bold">PPKD JAKARTA PUSAT</h1>
+                <p class="mt-1 fs-6 fw-light text-center">Jl. Karet Pasar Baru Barat, Karet Tengsin, Kecamatan Tanah
+                    Abang, Kota
+                    Jakarta
+                    Pusat,
+                    Daerah Khusus
+                    Ibukota Jakarta 10250</p>
+            </div>
+            <div class="col-md-2 bg-light d-flex justify-content-center align-items-center">
+                <img class="img-fluid " src="assets/img/logo dki.png" style="width: 95px;" alt="">
+            </div>
+            <!-- header end -->
+            <!-- </div> -->
+        </div>
+
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-lg bg-warning sticky-top px-3">
+            <div class="container-fluid px-0">
+                <i class="bi bi-award-fill me-2"></i>
+                <a class="navbar-brand" href="#">PPKD JAKPUS</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- navbar end -->
+
+        <marquee scrollamount="10" class="bg-primary fw-semibold text-light" behavior="scroll" direction="left">
+            <p>Selamat datang di Portal Berita PPKD Jakarta Pusat. Terima kasih atas kunjungan Anda. Dapatkan
+                informasi
+                terbaru seputar kegiatan, pelatihan, pengumuman, dan berbagai informasi lainnya di sini.</p>
+        </marquee>
+
+        <!-- <div class="card d-flex justify-content-center p-5">
+            <div class="w-100 p-2 border">
+                <h3 class="card-title text-center">Login</h3>
+                <form class="card-body">
+                    <div class="mb-3">
+                        <label for="exampleInputEmail1" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleInputPassword1" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="exampleInputPassword1">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                    </div>
+                    <button class="mb-3 w-100 p-2 bg-success text-white" type="submit" class="btn">Submit</button>
+                </form>
+            </div>
+        </div> -->
+
+        <div class="container rounded-5">
+            <div class="card m-4" style="width: auto;">
+                <h3 class="card-title text-center bg-warning text-black p-3" style="--bs-bg-opacity: .6">
+                    Login
+                </h3>
+                <div class="d-flex justify-content-center m-3">
+                    <form class="w-75">
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp" placeholder="Masukan Email">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1"
+                                placeholder="Masukan Password">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit"
+                            class="btn btn-primary mb-3 w-100 p-2 bg-success text-whit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="mt-2 bg-primary p-2">
+        <div class="row">
+            <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                <p class="mb-0 text-light">
+                    Copyright&copy; PPKD - Jakarta Pusat
+                </p>
+            </div>
+
+            <div class="col-md-6 text-center text-md-end">
+                <p class="mb-0 text-light">
+                    Privacy Policy
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- footer End-->
+
+
+
+    <!-- Java Script -->
+    <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+
+    </script>
+    <!-- Java Script END -->
+</body>
+
+</html>
